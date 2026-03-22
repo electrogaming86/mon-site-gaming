@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Gaming & Informatique</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #020617, #0f172a);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+header h1 {
+    color: #38bdf8;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #0f172a;
+    box-shadow: 0 0 10px #38bdf8;
+}
+
+nav a {
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #38bdf8;
+    color: black;
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    padding: 30px;
+}
+
+.active {
+    display: block;
+}
+
+/* CARTES */
+.card {
+    background: #1e293b;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px transparent;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px #38bdf8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🎮 Gaming & Informatique 💻</h1>
+    <p>Bienvenue sur mon univers gamer</p>
+</header>
+
+<nav>
+    <a onclick="showSection('accueil')">Accueil</a>
+    <a onclick="showSection('jeux')">Jeux</a>
+    <a onclick="showSection('tuto')">Tutoriels</a>
+    <a onclick="showSection('apropos')">À propos</a>
+</nav>
+
+<!-- ACCUEIL -->
+<section id="accueil" class="section active">
+    <h2>🔥 Accueil</h2>
+    <p>Bienvenue sur mon site dédié au gaming et à l'informatique !</p>
+</section>
+
+<!-- JEUX -->
+<section id="jeux" class="section">
+    <h2>🎮 Mes jeux préférés</h2>
+
+    <div class="card">
+        <h3>Fortnite</h3>
+        <p>Battle royale rapide et fun.</p>
+    </div>
+
+    <div class="card">
+        <h3>Minecraft</h3>
+        <p>Création, survie et imagination infinie.</p>
+    </div>
+
+</section>
+
+<!-- TUTORIELS -->
+<section id="tuto" class="section">
+    <h2>💻 Tutoriels</h2>
+
+    <div class="card">
+        <p>Comment monter son PC gamer 🔧</p>
+    </div>
+
+    <div class="card">
+        <p>Apprendre le HTML facilement</p>
+    </div>
+
+</section>
+
+<!-- A PROPOS -->
+<section id="apropos" class="section">
+    <h2>👤 À propos</h2>
+    <p>Je suis passionné par le gaming et l'informatique.</p>
+</section>
+
+<footer>
+    <p>© 2026 - Mon site gamer</p>
+</footer>
+
+<script>
+function showSection(id) {
+    let sections = document.querySelectorAll('.section');
+    sections.forEach(section => {
+        section.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
